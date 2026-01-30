@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "clupapp-3ba0e",
+          "appId": "1:224857740010:android:0d365d79c1cb377a183d93",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "clupapp-3ba0e",
+          "appId": "1:224857740010:ios:a643b45e6b7ad1b1183d93",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "clupapp-3ba0e",
+          "appId": "1:224857740010:ios:a643b45e6b7ad1b1183d93",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "clupapp-3ba0e",
+          "configurations": {
+            "android": "1:224857740010:android:0d365d79c1cb377a183d93",
+            "ios": "1:224857740010:ios:a643b45e6b7ad1b1183d93",
+            "macos": "1:224857740010:ios:a643b45e6b7ad1b1183d93",
+            "web": "1:224857740010:web:a9f6ae6ed8dd46bd183d93",
+            "windows": "1:224857740010:web:1cbb5c80c5827347183d93"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

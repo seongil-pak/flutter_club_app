@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>224857740010-62okmgpijsh09o8s105bos6chdksj5jk.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.224857740010-62okmgpijsh09o8s105bos6chdksj5jk</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>224857740010-j12asg4tqvjbut49ap505j2p1tmnc64k.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDYZz8BZ0NVUEi9ZK0AYLWS1Wo6ng8fZU0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>224857740010</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.flutterClubApp</string>
+	<key>PROJECT_ID</key>
+	<string>clupapp-3ba0e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>clupapp-3ba0e.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:224857740010:ios:a643b45e6b7ad1b1183d93</string>
+</dict>
+</plist>

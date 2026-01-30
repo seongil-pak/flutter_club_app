@@ -1,0 +1,46 @@
+name: flutter_club_app
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 아이콘 패키지
+  cupertino_icons: ^1.0.8
+
+  # 🔥 파이어베이스 패키지
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+  firebase_auth: ^5.3.1
+
+  # 📸 [여기에 추가됨] 갤러리 및 스토리지 패키지
+  image_picker: ^1.0.7
+  firebase_storage: ^12.3.0
+  firebase_messaging: ^15.2.10
+  flutter_local_notifications: ^19.5.0
+  google_sign_in: ^6.2.2
+  sign_in_with_apple: ^7.0.1
+  kakao_flutter_sdk_user: ^1.9.7+3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+# 👇 여기부터 끝까지 복사해서 pubspec.yaml 맨 아래에 붙여넣으세요!
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon.png" # 아까 넣은 이미지 경로
+  min_sdk_android: 21
+  adaptive_icon_background: "#FF5722" # (선택) 안드로이드용 주황색 배경 코드
+  adaptive_icon_foreground: "assets/icon.png" # (선택)
